@@ -2,6 +2,8 @@
 <html lang="fa" dir="rtl">
 
 <head>
+    <link rel="icon" type="image/svg"
+    href="images/BookStore.svg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>محصولات | سرزمین کتاب</title>
@@ -59,8 +61,11 @@
                 <img src="images/بوف کور.jpg" alt="بوف کور">
                 <h3>بوف کور</h3>
                 <p>صادق هدایت</p>
-                <p class="price">400,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <p class="price"><del>400,000 تومان</del></p>
+                <p class="price">قیمت با 5 درصد تخفیف: 380,000 تومان</p>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="2" data-category="iran">
@@ -68,7 +73,9 @@
                 <h3>جای خالی سلوچ</h3>
                 <p>محمود دولت‌آبادی</p>
                 <p class="price">1,600,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="3" data-category="iran">
@@ -76,15 +83,19 @@
                 <h3>شاهنامه</h3>
                 <p>فردوسی</p>
                 <p class="price">3,850,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="4" data-category="russia">
                 <img src="images/جنایات و مکافات.jpg" alt="جنایت و مکافات">
                 <h3>جنایت و مکافات</h3>
-                <p>فئودور داستایفسکی</p>
-                <p class="price">2,800,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <p class="price"><del>2,800,000 تومان</del></p>
+                <p class="price">قیمت با 10 درصد تخفیف: 2,520,000 تومان</p>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="5" data-category="russia">
@@ -92,7 +103,9 @@
                 <h3>برادران کارامازوف</h3>
                 <p>فئودور داستایفسکی</p>
                 <p class="price">2,500,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="6" data-category="russia">
@@ -100,7 +113,9 @@
                 <h3>آنا کارنینا</h3>
                 <p>لئو تولستوی</p>
                 <p class="price">2,200,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="7" data-category="france">
@@ -108,26 +123,97 @@
                 <h3>شازده کوچولو</h3>
                 <p>آنتوان دو سنت اگزوپری</p>
                 <p class="price">350,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="8" data-category="france">
                 <img src="images/ژرمینال.jpg" alt="ژرمینال">
                 <h3>ژرمینال</h3>
                 <p>امیل زولا</p>
-                <p class="price">980,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <p class="price"><del>980,000 تومان</del></p>
+                <p class="price">قیمت با 20 درصد تخفیف: 784,000 تومان</p>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
             <article class="product-card" data-id="9" data-category="france">
                 <img src="images/بیگانه.jpg" alt="بیگانه">
                 <h3>بیگانه</h3>
                 <p>آلبر کامو</p>
-                <p class="price">300,000 تومان</p>
-                <button>مشاهده جزئیات</button>
+                <p class="price"><del>300,000 تومان</del></p>
+                <p class="price">قیمت با 20 درصد تخفیف: 240,000 تومان</p>
+                <button popovertarget="product-modal">
+    مشاهده جزئیات
+</button>
             </article>
 
         </section>
+        <div id="product-modal" popover>
+
+    <button popovertarget="product-modal">
+        بستن 
+    </button>
+
+    <h2>بوف کور</h2>
+
+    <img src="images/بوف کور.jpg" alt="بوف کور">
+
+    <p>نویسنده: صادق هدایت</p>
+
+    <p><del>400,000 تومان</del></p>
+    <p>قیمت با 5 درصد تخفیف: 380,000 تومان</p>
+    <p>وضعیت موجودی: موجود</p>
+
+    <label>نوع جلد:</label>
+
+    <select>
+        <option>شومیز</option>
+        <option>گالینگور</option>
+    </select>
+
+    <br><br>
+
+    <label>تعداد:</label>
+
+    <input type="number" min="1" value="1">
+
+    <br><br>
+
+    <button>
+        افزودن به سبد خرید
+    </button>
+
+    <h3>توضیحات کتاب</h3>
+
+    <p>
+       کتاب بوف کور، رمانی نوشته ی صادق هدایت است که اولین بار در سال 1935 وارد بازار نشر شد. این رمان جاودان که به شکلی گسترده به عنوان شاهکار هدایت در نظر گرفته می شود، مهم ترین اثری است که در طول قرن گذشته، از ادبیات ایران به ادبیات جهان صادر شده است. بوف کور در ظاهر، خود را داستانی درباره ی عشقی محکوم به شکست معرفی می کند اما با ورق زدن هر صفحه از این کتاب ماندگار، حقایق، شکلی گنگ و گیج کننده به خود می گیرند و مخاطب خیلی زود درمی یابد که بوف کور، چیزی بسیار بیشتر از فقط یک داستان عاشقانه است. با وجود این که رمان بوف کور با آثار نویسندگانی همچون کافکا، ریلکه و آلن پو مقایسه شده، این اثر را به راحتی نمی توان در دسته ای مشخص طبقه بندی کرد. بوف کور، داستانی به یاد ماندنی و وهم آلود است درباره ی فقدان و سقوط در پرتگاه جنون. این اثر عجیب و کم نظیر از هدایت، سرشار از نمادگرایی هایی تأثیرگذار و تصاویر سوررئالیستی دلهره آور است و به داستان مردی جوان می پردازد که به خاطر از دست دادن معشوقه ی اسرارآمیز خود، در دنیای کابوس وار ناامیدی غرق می شود. همزمان با شوریدگی و دیوانگی تدریجی راوی، مخاطب در طوفان سهمگین نگرش تاریک هدایت نسبت به زندگی و هستی بشر اسیر می شود.
+    </p>
+
+    <h3>مشخصات کتاب</h3>
+
+    <table border="1">
+        <tr>
+            <th>مشخصه</th>
+            <th>مقدار</th>
+        </tr>
+        <tr>
+            <td>نویسنده</td>
+            <td>صادق هدایت</td>
+        </tr>
+        <tr>
+            <td>زبان</td>
+            <td>فارسی</td>
+        </tr>
+        <tr>
+            <td>دسته‌بندی</td>
+            <td>ادبیات ایران</td>
+        </tr>
+    </table>
+
+</div>
 
         <footer>
 
