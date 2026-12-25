@@ -16,11 +16,17 @@
     <header class="H">
 
         <h1>سرزمین کتاب</h1>
+         <button id="toggle-menu" class="menu-btn">
+          ☰
+        </button>
 
         <nav>
-            <a href="index.html">خانه</a> |
-            <a href="products.html">محصولات</a> |
-            <a href="cart.html">سبد خرید 🛒 (2)</a> |
+            <a href="index.html">خانه</a> 
+            <a href="products.html">محصولات</a> 
+            <a href="cart.html">
+            سبد خرید 🛒
+            <span id="cart-count">0</span>
+            </a> 
             <a href="orders.html">سفارش‌های من</a>
         </nav>
 
@@ -63,7 +69,7 @@
 
                     <h3>بوف کور</h3>
 
-                    <p><del>400,000 تومان</del></p>
+                    <p><del>قیمت واحد:400,000 تومان</del></p>
                     <p>قیمت با 5 درصد تخفیف: 380,000 تومان</p>
 
                     <div class="quantity">
@@ -177,6 +183,8 @@
 
         </section>
 
+    </main>
+
         <footer>
 
             <h3>مشخصات سازنده سایت</h3>
@@ -196,9 +204,8 @@
             <p>تمامی حقوق این سایت محفوظ است © 2026</p>
 
         </footer>
-
-    </main>
-
+        <script src="js/storage.js"></script>
+        <script src="Js/menu.js"></script>
 </body>
 
 </html>

@@ -1058,3 +1058,29 @@ footer
         overflow-wrap: anywhere;
     }
 }
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    #nav-main {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        width: 100%;
+    }
+
+    #nav-main.active {
+        display: flex;
+    }
+
+}
