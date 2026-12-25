@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/svg"
+    href="images/BookStore.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبد خرید | سرزمین کتاب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="H">
+
+        <h1>سرزمین کتاب</h1>
+         <button id="toggle-menu" class="menu-btn">
+          ☰
+        </button>
+
+        <nav>
+            <a href="index.html">خانه</a> 
+            <a href="products.html">محصولات</a> 
+            <a href="cart.html">سبد خرید 🛒 (2)</a> 
+            <a href="orders.html">سفارش‌های من</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <section class="breadcrumb">
+
+            <a href="index.html">خانه</a>
+            /
+            <span>سبد خرید</span>
+
+        </section>
+
+
+        <h2 class="Title">سبد خرید من</h2>
+
+
+        <section id="cart-empty" style="display: none;">
+
+            <h3>سبد خرید شما خالی است!</h3>
+
+            <p>هنوز محصولی به سبد خرید خود اضافه نکرده‌اید.</p>
+
+            <a href="products.html">مشاهده محصولات</a>
+
+        </section>
+
+        <section class="cart-container">
+
+
+            <article class="cart-item">
+
+                <img src="images/بوف کور.jpg" alt="بوف کور">
+
+                <div class="cart-info">
+
+                    <h3>بوف کور</h3>
+
+                    <p><del>400,000 تومان</del></p>
+                    <p>قیمت با 5 درصد تخفیف: 380,000 تومان</p>
+
+                    <div class="quantity">
+
+                        <button>+</button>
+
+                        <span>1</span>
+
+                        <button>−</button>
+
+                    </div>
+                    <p>جمع: 380,000 تومان</p>
+
+
+                    
+
+                    <button class="remove-btn">حذف محصول</button>
+
+                </div>
+
+            </article>
+
+
+            <article class="cart-item">
+
+                <img src="images/شاهنامه.jpg" alt="شاهنامه">
+
+                <div class="cart-info">
+
+                    <h3>شاهنامه</h3>
+
+                    <p>قیمت واحد: 3,850,000 تومان</p>
+
+                    <div class="quantity">
+
+                        <button>+</button>
+
+                        <span>1</span>
+
+                        <button>−</button>
+
+                    </div>
+
+                    <p class="total-price">
+                        جمع: 3,850,000 تومان
+                    </p>
+
+                    <button class="remove-btn">حذف محصول</button>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <div class="continue-shopping">
+
+            <a href="products.html">← ادامه خرید</a>
+
+        </div>
+
+
+        <section class="order-summary">
+
+            <h2>خلاصه سفارش</h2>
+
+            <div class="summary-row">
+
+                <span>جمع کل:</span>
+
+                <span>4,250,000 تومان</span>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>هزینه ارسال:</span>
+
+                <span>50,000 تومان</span>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>تخفیف:</span>
+
+                <span>20,000 تومان</span>
+
+            </div>
+
+
+            <hr>
+
+
+            <div class="summary-row final-price">
+
+                <strong>مبلغ نهایی:</strong>
+
+                <strong>4,280,000 تومان</strong>
+
+            </div>
+
+
+            <a href="payment.html" class="pay-btn">
+                پرداخت
+            </a>
+
+        </section>
+
+    </main>
+
+        <footer>
+
+            <h3>مشخصات سازنده سایت</h3>
+
+            <p>نام و نام خانوادگی: آرمین رنجبری</p>
+
+            <p>شماره دانشجویی: 405521342</p>
+
+            <p>
+                گیت‌هاب:
+                <a href="https://github.com/Armin-Ranjbari"
+                   target="_blank">
+                    https://github.com/Armin-Ranjbari
+                </a>
+            </p>
+
+            <p>تمامی حقوق این سایت محفوظ است © 2026</p>
+
+        </footer>
+<script src="Js/menu.js"></script>
+</body>
+
+</html>

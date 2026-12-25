@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/svg"
+    href="images/BookStore.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>پرداخت | سرزمین کتاب</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="H">
+
+        <h1>سرزمین کتاب</h1>
+         <button id="toggle-menu" class="menu-btn">
+          ☰
+        </button>
+
+        <nav>
+            <a href="index.html">خانه</a> 
+            <a href="products.html">محصولات</a> 
+            <a href="cart.html">سبد خرید 🛒</a> 
+            <a href="orders.html">سفارش‌های من</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="breadcrumb">
+
+            <a href="index.html">خانه</a>
+            /
+            <a href="cart.html">سبد خرید</a>
+            /
+            <span>پرداخت</span>
+
+        </section>
+
+        <h2 class="Title">تکمیل اطلاعات و پرداخت</h2>
+
+        <section class="payment-container">
+
+            <h2>اطلاعات خریدار</h2>
+
+            <form action="success.html" method="get">
+
+                <div class="form-group">
+
+                    <label for="fullname">نام و نام خانوادگی:</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="نام و نام خانوادگی خود را وارد کنید"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="phone">شماره تماس:</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        pattern="09[0-9]{9}"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="address">آدرس کامل:</label>
+
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="4"
+                        placeholder="آدرس محل دریافت سفارش را وارد کنید"
+                        required></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="postalcode">کد پستی:</label>
+
+                    <input
+                        type="text"
+                        id="postalcode"
+                        name="postalcode"
+                        placeholder="کد پستی ۱۰ رقمی"
+                        pattern="[0-9]{10}"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="payment-method">روش پرداخت:</label>
+
+                    <select id="payment-method" name="payment-method" required>
+
+                        <option value="">انتخاب روش پرداخت</option>
+
+                        <option value="online">پرداخت آنلاین</option>
+
+                        <option value="cash">پرداخت در محل</option>
+
+                    </select>
+
+                </div>
+
+                <div class="payment-summary">
+
+                    <h3>خلاصه سفارش</h3>
+
+                    <div class="summary-row">
+
+                        <span>جمع محصولات:</span>
+
+                        <span>4,230,000 تومان</span>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <span>هزینه ارسال:</span>
+
+                        <span>50,000 تومان</span>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row final-price">
+
+                        <strong>مبلغ قابل پرداخت:</strong>
+
+                        <strong>4,280,000 تومان</strong>
+
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    ثبت و تأیید سفارش
+                </button>
+
+            </form>
+
+        </section>
+
+        <div class="continue-shopping">
+
+            <a href="cart.html">بازگشت به سبد خرید</a>
+
+        </div>
+
+    </main>
+    
+    <footer>
+
+            <h3>مشخصات سازنده سایت</h3>
+
+            <p>نام و نام خانوادگی: آرمین رنجبری</p>
+
+            <p>شماره دانشجویی: 405521342</p>
+
+            <p>
+                گیت‌هاب:
+                <a href="https://github.com/Armin-Ranjbari"
+                   target="_blank">
+                    https://github.com/Armin-Ranjbari
+                </a>
+            </p>
+
+            <p>تمامی حقوق این سایت محفوظ است © 2026</p>
+
+        </footer>
+<script src="Js/menu.js"></script>
+</body>
+
+</html>
