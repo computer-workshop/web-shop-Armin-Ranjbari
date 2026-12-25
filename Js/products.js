@@ -15,8 +15,8 @@ function refreshProductsCartCount() {
         return sum + (Number(product.qty) || 1);
     }, 0);
 
-    document.querySelectorAll("#count-cart").forEach(element => {
-        element.textContent = count.toLocaleString("fa-IR");
+    document.querySelectorAll("#cart-count").forEach(element => {
+        element.textContent = count.toLocaleString("en-US");
     });
 }
 function addProductToCart(card) {
@@ -70,4 +70,64 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
     refreshProductsCartCount();
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const filterButtons = document.querySelectorAll(".filters button");
+    const searchInput = document.getElementById("search");
+    const searchMessage = document.getElementById("search-message");
+    const productCards = document.querySelectorAll(".product-card");
+
+    let selectedCategory = "all";
+
+    function filterProducts() {
+
+        const searchText = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        productCards.forEach(card => {
+
+            const productName = (card.dataset.name || "").trim().toLowerCase();
+            const productCategory = card.dataset.category;
+
+            const matchesSearch = productName.includes(searchText);
+
+            const matchesCategory =
+                selectedCategory === "all" ||
+                productCategory === selectedCategory;
+
+            if (matchesSearch && matchesCategory) {
+                card.hidden = false;
+                visibleCount++;
+            } else {
+                card.hidden = true;
+            }
+
+        });
+
+        searchMessage.hidden = visibleCount > 0;
+
+    }
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            selectedCategory = button.dataset.category;
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            filterProducts();
+
+        });
+
+    });
+
+    searchInput.addEventListener("input", filterProducts);
+
 });

@@ -28,7 +28,7 @@
 
             <a href="cart.html">
                 سبد خرید 🛒
-                <span id="cart-count">0</span>
+                <span id="cart-count">(0)</span>
             </a>
 
             <a href="orders.html">سفارش‌های من</a>
@@ -49,11 +49,15 @@
         <section class="toolbar">
 
             <input
-                type="text"
+                 type="text"
+                id="search"
                 placeholder="جستجوی کتاب"
                 class="Search"
+                autocomplete="off"
             >
-
+            <p id="search-message" hidden>
+             محصولی یافت نشد.
+            </p>            
             <div class="filters">
 
                 <button data-category="all">همه</button>
