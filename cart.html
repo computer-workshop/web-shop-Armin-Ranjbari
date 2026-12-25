@@ -2,8 +2,8 @@
 <html lang="fa" dir="rtl">
 
 <head>
-    <link rel="icon" type="image/svg"
-          href="images/BookStore.svg">
+    <link rel="icon" type="image/png"
+    href="images/BookStore.png">
 
     <meta charset="UTF-8">
     <meta name="viewport"
@@ -24,7 +24,7 @@
             ☰
         </button>
 
-        <nav>
+        <nav id="nav-main">
 
             <a href="index.html">خانه</a>
 
@@ -48,21 +48,20 @@
             /
             <span>سبد خرید</span>
 
-        </section>
-
         <h2 class="Title">سبد خرید من</h2>
-        <section id="cart-empty" style="display: none;">
 
+        <section id="cart-empty" hidden>
+        
             <h3>سبد خرید شما خالی است!</h3>
-
+        
             <p>
                 هنوز محصولی به سبد خرید خود اضافه نکرده‌اید.
             </p>
-
+        
             <a href="products.html">
                 مشاهده محصولات
             </a>
-
+        
         </section>
         <section class="cart-container" id="cart-items">
 
@@ -108,7 +107,7 @@
 
                 <strong>مبلغ نهایی:</strong>
 
-                <strong id="final-total">۰ تومان</strong>
+                <strong id="final-total">0 تومان</strong>
 
             </div>
 
@@ -141,9 +140,9 @@
         </p>
 
     </footer>
-    <script src="js/storage.js"></script>
-    <script src="js/menu.js"></script>
-    <script src="js/cart.js"></script>
+    <script src="Js/storage.js"></script>
+    <script src="Js/menu.js"></script>
+    <script src="Js/cart.js"></script>
 </body>
 
 </html>
