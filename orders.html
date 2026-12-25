@@ -3,8 +3,8 @@
 <html lang="fa" dir="rtl">
 
 <head>
-    <link rel="icon" type="image/svg"
-    href="images/BookStore.svg">
+    <link rel="icon" type="image/png"
+    href="images/BookStore.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -18,14 +18,18 @@
     <header class="H">
 
         <h1>سرزمین کتاب</h1>
-         <button id="toggle-menu" class="menu-btn">
-        ☰
+
+        <button id="menu-toggle" class="menu-btn" type="button">
+            ☰
         </button>
 
-        <nav>
-            <a href="index.html">خانه</a> 
-            <a href="products.html">محصولات</a> 
-            <a href="cart.html">سبد خرید 🛒</a> 
+        <nav id="main-nav">
+            <a href="index.html">خانه</a>
+            <a href="products.html">محصولات</a>
+            <a href="cart.html">
+                سبد خرید 🛒
+                <span id="cart-count">0</span>
+            </a>
             <a href="orders.html">سفارش‌های من</a>
         </nav>
 
@@ -34,67 +38,34 @@
     <main>
 
         <section class="breadcrumb">
-
             <a href="index.html">خانه</a>
             /
             <span>سفارش‌های من</span>
-
         </section>
 
         <h2 class="Title">سفارش‌های من</h2>
 
         <section class="orders-container">
 
-            <table class="orders-table">
+            <table class="orders-table" id="orders-table">
 
                 <thead>
-
                     <tr>
+                        <th>شناسه سفارش</th>
                         <th>تاریخ سفارش</th>
                         <th>محصولات</th>
                         <th>مبلغ کل</th>
-                        <th>وضعیت سفارش</th>
                     </tr>
-
                 </thead>
 
-                <tbody>
-
-                    <tr>
-                        <td>1405/09/10</td>
-                        <td>بوف کور</td>
-                        <td>380,000 تومان</td>
-                        <td class="order-success">
-                            تحویل داده شده
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>1405/09/15</td>
-                        <td>شاهنامه</td>
-                        <td>3,850,000 تومان</td>
-                        <td class="order-pending">
-                            در حال ارسال
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>1405/09/18</td>
-                        <td>پیرمرد و دریا</td>
-                        <td>780,000 تومان</td>
-                        <td class="order-cancelled">
-                            لغو شده
-                        </td>
-                    </tr>
-
+                <tbody id="orders-list">
                 </tbody>
 
             </table>
 
         </section>
 
-
-        <section class="orders-empty">
+        <section class="orders-empty" id="orders-empty" hidden>
 
             <h3>هنوز سفارشی ثبت نکرده‌اید!</h3>
 
@@ -110,7 +81,6 @@
         </section>
 
     </main>
-
     <footer>
 
         <h3>مشخصات سازنده سایت</h3>
@@ -134,7 +104,7 @@
 
     </footer>
     <script src="js/storage.js"></script>
-    <script src="Js/menu.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/orders.js"></script>
 </body>
-
 </html>
