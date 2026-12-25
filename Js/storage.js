@@ -58,7 +58,7 @@ function updateCartCount() {
     }, 0);
 
     document.querySelectorAll("#cart-count").forEach(element => {
-        element.textContent = count.toLocaleString("fa-IR");
+        element.textContent = count.toLocaleString("en-US");
     });
 }
 

@@ -3,9 +3,10 @@
 <html lang="fa" dir="rtl">
 
 <head>
-    <link rel="icon" type="image/svg" href="images/BookStore.svg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/svg" href="images/BookStore.svg">
     <title>محصولات | سرزمین کتاب</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -46,9 +47,11 @@
 
         <section class="toolbar">
 
-            <input type="text"
-                   placeholder="جستجوی کتاب"
-                   class="Search">
+            <input
+                type="text"
+                placeholder="جستجوی کتاب"
+                class="Search"
+            >
 
             <div class="filters">
 
@@ -63,12 +66,15 @@
 
         <section class="products-grid">
 
-            <!-- محصول ۱ -->
+
             <article class="product-card"
-                     data-id="1"
-                     data-name="بوف کور"
-                     data-price="380000"
-                     data-category="iran">
+                data-id="1"
+                data-name="بوف کور"
+                data-price="380000"
+                data-old-price="400000"
+                data-author="صادق هدایت"
+                data-category="iran"
+                data-description="بوف کور رمانی مشهور از صادق هدایت است که با فضایی رازآلود و روایت خاص خود، یکی از آثار برجسته ادبیات معاصر ایران به شمار می‌رود.">
 
                 <img src="images/بوف کور.jpg" alt="بوف کور">
 
@@ -83,47 +89,54 @@
                     قیمت با 5 درصد تخفیف: 380,000 تومان
                 </p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۲ -->
             <article class="product-card"
-                     data-id="2"
-                     data-name="جای خالی سلوچ"
-                     data-price="1600000"
-                     data-category="iran">
+                data-id="2"
+                data-name="جای خالی سلوچ"
+                data-price="1600000"
+                data-old-price="1600000"
+                data-author="محمود دولت‌آبادی"
+                data-category="iran"
+                data-description="جای خالی سلوچ رمانی از محمود دولت‌آبادی است که زندگی، رنج‌ها و دشواری‌های مردم روستایی را به تصویر می‌کشد.">
 
                 <img src="images/جای خالی سلوچ (1).jpg"
-                     alt="جای خالی سلوچ">
+                    alt="جای خالی سلوچ">
 
                 <h3>جای خالی سلوچ</h3>
                 <p>محمود دولت‌آبادی</p>
 
                 <p class="price">1,600,000 تومان</p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۳ -->
+
             <article class="product-card"
-                     data-id="3"
-                     data-name="شاهنامه"
-                     data-price="3850000"
-                     data-category="iran">
+                data-id="3"
+                data-name="شاهنامه"
+                data-price="3850000"
+                data-old-price="3850000"
+                data-author="فردوسی"
+                data-category="iran"
+                data-description="شاهنامه اثر بزرگ حکیم ابوالقاسم فردوسی، مجموعه‌ای از داستان‌های اسطوره‌ای، پهلوانی و تاریخی ایران است.">
 
                 <img src="images/شاهنامه.jpg" alt="شاهنامه">
 
@@ -132,25 +145,28 @@
 
                 <p class="price">3,850,000 تومان</p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۴ -->
             <article class="product-card"
-                     data-id="4"
-                     data-name="جنایت و مکافات"
-                     data-price="2520000"
-                     data-category="russia">
+                data-id="4"
+                data-name="جنایت و مکافات"
+                data-price="2520000"
+                data-old-price="2800000"
+                data-author="فئودور داستایفسکی"
+                data-category="russia"
+                data-description="جنایت و مکافات رمانی روان‌شناختی از داستایفسکی است که به موضوعاتی مانند وجدان، گناه، عدالت و پیامدهای انتخاب‌های انسان می‌پردازد.">
 
                 <img src="images/جنایات و مکافات.jpg"
-                     alt="جنایت و مکافات">
+                    alt="جنایت و مکافات">
 
                 <h3>جنایت و مکافات</h3>
                 <p>فئودور داستایفسکی</p>
@@ -163,100 +179,114 @@
                     قیمت با 10 درصد تخفیف: 2,520,000 تومان
                 </p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۵ -->
             <article class="product-card"
-                     data-id="5"
-                     data-name="برادران کارامازوف"
-                     data-price="2500000"
-                     data-category="russia">
+                data-id="5"
+                data-name="برادران کارامازوف"
+                data-price="2500000"
+                data-old-price="2500000"
+                data-author="فئودور داستایفسکی"
+                data-category="russia"
+                data-description="برادران کارامازوف رمانی فلسفی و روان‌شناختی درباره خانواده، ایمان، اخلاق و روابط پیچیده انسانی است.">
 
                 <img src="images/برادران کارامازوف.jpg"
-                     alt="برادران کارامازوف">
+                    alt="برادران کارامازوف">
 
                 <h3>برادران کارامازوف</h3>
                 <p>فئودور داستایفسکی</p>
 
                 <p class="price">2,500,000 تومان</p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۶ -->
+
             <article class="product-card"
-                     data-id="6"
-                     data-name="آنا کارنینا"
-                     data-price="2200000"
-                     data-category="russia">
+                data-id="6"
+                data-name="آنا کارنینا"
+                data-price="2200000"
+                data-old-price="2200000"
+                data-author="لئو تولستوی"
+                data-category="russia"
+                data-description="آنا کارنینا شاهکاری از لئو تولستوی است که عشق، خانواده، جامعه و تضادهای زندگی انسان را روایت می‌کند.">
 
                 <img src="images/آنا کارنینا.jpg"
-                     alt="آنا کارنینا">
+                    alt="آنا کارنینا">
 
                 <h3>آنا کارنینا</h3>
                 <p>لئو تولستوی</p>
 
                 <p class="price">2,200,000 تومان</p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۷ -->
             <article class="product-card"
-                     data-id="7"
-                     data-name="شازده کوچولو"
-                     data-price="350000"
-                     data-category="france">
+                data-id="7"
+                data-name="شازده کوچولو"
+                data-price="350000"
+                data-old-price="350000"
+                data-author="آنتوان دو سنت اگزوپری"
+                data-category="france"
+                data-description="شازده کوچولو داستانی نمادین و تأثیرگذار درباره دوستی، عشق، مسئولیت و نگاه متفاوت به جهان است.">
 
                 <img src="images/شازده کوچولو.jpg"
-                     alt="شازده کوچولو">
+                    alt="شازده کوچولو">
 
                 <h3>شازده کوچولو</h3>
                 <p>آنتوان دو سنت اگزوپری</p>
 
                 <p class="price">350,000 تومان</p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۸ -->
+
             <article class="product-card"
-                     data-id="8"
-                     data-name="ژرمینال"
-                     data-price="784000"
-                     data-category="france">
+                data-id="8"
+                data-name="ژرمینال"
+                data-price="784000"
+                data-old-price="980000"
+                data-author="امیل زولا"
+                data-category="france"
+                data-description="ژرمینال رمانی از امیل زولا درباره زندگی کارگران معدن، شرایط دشوار کاری و مبارزه برای عدالت اجتماعی است.">
 
                 <img src="images/ژرمینال.jpg"
-                     alt="ژرمینال">
+                    alt="ژرمینال">
 
                 <h3>ژرمینال</h3>
                 <p>امیل زولا</p>
@@ -269,25 +299,29 @@
                     قیمت با 20 درصد تخفیف: 784,000 تومان
                 </p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
             </article>
 
-            <!-- محصول ۹ -->
+
             <article class="product-card"
-                     data-id="9"
-                     data-name="بیگانه"
-                     data-price="240000"
-                     data-category="france">
+                data-id="9"
+                data-name="بیگانه"
+                data-price="240000"
+                data-old-price="300000"
+                data-author="آلبر کامو"
+                data-category="france"
+                data-description="بیگانه رمانی فلسفی از آلبر کامو درباره بیگانگی انسان، معنای زندگی و مواجهه فرد با جامعه است.">
 
                 <img src="images/بیگانه.jpg"
-                     alt="بیگانه">
+                    alt="بیگانه">
 
                 <h3>بیگانه</h3>
                 <p>آلبر کامو</p>
@@ -300,11 +334,12 @@
                     قیمت با 20 درصد تخفیف: 240,000 تومان
                 </p>
 
-                <button popovertarget="product-modal">
+                <button type="button" class="quick-view"
+                    popovertarget="product-modal">
                     مشاهده جزئیات
                 </button>
 
-                <button class="add-to-cart">
+                <button type="button" class="add-to-cart">
                     افزودن به سبد خرید
                 </button>
 
@@ -312,99 +347,69 @@
 
         </section>
 
-        <!-- پنجره جزئیات فعلی بوف کور -->
         <div id="product-modal" popover>
 
-            <button popovertarget="product-modal">
+            <button type="button" popovertarget="product-modal">
                 بستن
             </button>
 
-            <h2>بوف کور</h2>
+            <h2 id="modal-name"></h2>
 
-            <img src="images/بوف کور.jpg" alt="بوف کور">
+            <img id="modal-image" src="" alt="">
 
-            <p>نویسنده: صادق هدایت</p>
+            <p id="modal-author"></p>
 
-            <p><del>قیمت واحد:400,000 تومان</del></p>
-            <p>قیمت با 5 درصد تخفیف: 380,000 تومان</p>
-            <p>وضعیت موجودی: موجود</p>
+            <p id="modal-old-price"></p>
 
-            <label>نوع جلد:</label>
+            <p id="modal-price"></p>
 
-            <select>
-                <option>شومیز</option>
-                <option>گالینگور</option>
-            </select>
-
-            <br><br>
-
-            <label>تعداد:</label>
-
-            <input type="number" min="1" value="1">
-
-            <br><br>
+            <p id="modal-stock">
+                وضعیت موجودی: موجود
+            </p>
 
             <h3>توضیحات کتاب</h3>
 
-            <p>
-                کتاب بوف کور، رمانی نوشته‌ی صادق هدایت است که اولین بار
-                در سال 1935 وارد بازار نشر شد. این رمان جاودان که به
-                شکلی گسترده به عنوان شاهکار هدایت در نظر گرفته می‌شود،
-                مهم‌ترین اثری است که در طول قرن گذشته، از ادبیات ایران
-                به ادبیات جهان صادر شده است.
-            </p>
+            <p id="modal-description"></p>
 
             <h3>مشخصات کتاب</h3>
 
             <table border="1">
+
                 <tr>
                     <th>مشخصه</th>
                     <th>مقدار</th>
                 </tr>
 
                 <tr>
-                    <td>نویسنده</td>
-                    <td>صادق هدایت</td>
+                    <td>نام کتاب</td>
+                    <td id="modal-table-name"></td>
                 </tr>
 
                 <tr>
-                    <td>زبان</td>
-                    <td>فارسی</td>
+                    <td>نویسنده</td>
+                    <td id="modal-table-author"></td>
                 </tr>
 
                 <tr>
                     <td>دسته‌بندی</td>
-                    <td>ادبیات ایران</td>
+                    <td id="modal-table-category"></td>
                 </tr>
+
             </table>
+
+            <br>
+
+            <button type="button" id="modal-add-to-cart">
+                افزودن به سبد خرید
+            </button>
 
         </div>
 
     </main>
-    <footer>
 
-        <h3>مشخصات سازنده سایت</h3>
-
-        <p>نام و نام خانوادگی: آرمین رنجبری</p>
-
-        <p>شماره دانشجویی: 405521342</p>
-
-        <p>
-            گیت‌هاب:
-            <a href="https://github.com/Armin-Ranjbari"
-               target="_blank">
-               https://github.com/Armin-Ranjbari
-            </a>
-        </p>
-
-        <p>
-            تمامی حقوق این سایت محفوظ است
-            © 2026
-        </p>
-
-    </footer>
     <script src="js/storage.js"></script>
     <script src="js/products.js"></script>
+    <script src="js/product.js"></script>
     <script src="js/menu.js"></script>
 
 </body>
