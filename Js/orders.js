@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const row = document.createElement("tr");
 
         const idCell = document.createElement("td");
-        idCell.textContent = Number(order.id).toLocaleString("en-US");
+        idCell.textContent = order.orderNumber || String(order.id).slice(-6);
 
        
         const dateCell = document.createElement("td");

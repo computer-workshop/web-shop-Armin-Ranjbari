@@ -651,12 +651,7 @@ a
     text-align: center;
     margin-bottom: 20px;
 }
-.summary-row {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    margin: 15px 0;
-}
+
 .final-price {
     color: #713f32;
     font-size: 17px;
@@ -808,21 +803,7 @@ a
 .success-container > p {
     line-height: 2;
 }
-.order-details {
-    background-color: #f9f5f2;
 
-    padding: 20px;
-    margin-top: 30px;
-
-    border-radius: 10px;
-
-    text-align: right;
-}
-.order-details h3 {
-    color: #713f32;
-    text-align: center;
-    margin-bottom: 20px;
-}
 .success-status {
     color: #278345;
     font-weight: bold;
