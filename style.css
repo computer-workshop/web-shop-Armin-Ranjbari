@@ -678,6 +678,13 @@ a
 .pay-btn:hover {
     background-color: #B4775E;
 }
+.pay-btn,
+.pay-btn:visited,
+.pay-btn:hover,
+.pay-btn:focus,
+.pay-btn:active {
+    color: #ffffff;
+}
 .payment-container {
     width: 90%;
     max-width: 650px;
@@ -1128,4 +1135,18 @@ footer
 
 #cart-empty a:hover {
     background-color: #713f32;
+}
+#search-message {
+    text-align: center;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px 20px;
+    background-color: #FAF7F2;
+    color: #713F32;
+    border: 1px solid #D8B8A5;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 2;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
 }
